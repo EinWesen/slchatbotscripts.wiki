@@ -1,0 +1,23 @@
+# $checkcooldown
+## Goal
+This parameter enables custom cooldownmessages for every command. It also allows Mods to bypass cooldowns
+## Sample
+```
+$checkcooldown("1","!mycooldown","600","Wait for $cooldown")
+```
+## Arguments (in order)
+### CooldownType
+* 1 = User cooldown
+* 2 = Global cooldown
+* 3 = User cooldown, but moderators are not affected
+* 4 = Global cooldown, but moderators are not affected
+### Cooldowname
+An internal name to track the cooldown is required. It is recommended to use the name of the command. But you could set two commands on teh same cooldown by using the same name.
+### Colldowntime
+:)
+### Messsage
+This message gets posted if the command is on cooldown.
+
+# $cooldown
+## Goal
+Returns the current time left on this cooldown. Can only be used in the $checkcooldown - message.
