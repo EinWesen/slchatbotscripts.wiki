@@ -1,6 +1,7 @@
 # $checkcooldown
 ## Goal
-This parameter enables custom cooldownmessages for every command. It also allows Mods to bypass cooldowns
+This parameter enables custom cooldownmessages for every command. It also allows Mods to bypass cooldowns.
+This parameter needs to be at the beginning of the command. Everything after it will be posted if there is no current cooldown.
 ## Sample
 ```
 $checkcooldown("1","!mycooldown","600","Wait for $cooldown") $username -> Command was executed
