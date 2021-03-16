@@ -3,7 +3,7 @@
 This parameter enables custom cooldownmessages for every command. It also allows Mods to bypass cooldowns
 ## Sample
 ```
-$checkcooldown("1","!mycooldown","600","Wait for $cooldown")
+$checkcooldown("1","!mycooldown","600","Wait for $cooldown") $username -> Command was executed
 ```
 ## Arguments (in order)
 ### CooldownType
