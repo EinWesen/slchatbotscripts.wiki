@@ -4,7 +4,7 @@ Returns all non empty lines of a textfile as string, seperated by a seperator.
 
 ## Sample
 ```
-Saved Lines : $readallines("c:\filename.txt", "|") !
+Saved Lines : $readalllines("c:\filename.txt", "|") !
 ```
 ## Arguments (in order)
 ### Filepath
