@@ -1,4 +1,3 @@
-# Overlay: TMI
 ## Goal
 Display a simple chat log, suitable as a overlay. (no user will logged in to twitch)
 
