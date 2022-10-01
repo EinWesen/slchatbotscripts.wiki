@@ -36,7 +36,7 @@ Allowed Values (as of writing): 1.0, 2.0, 3.0
 ### emoteSize
 Default: 16
 
-Size set resize the emote to.
+Size set resize the emote to. Set to 0 to disable resizing
 
 ### autodelete
 Default: true
