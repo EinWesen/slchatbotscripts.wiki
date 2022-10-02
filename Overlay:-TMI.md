@@ -15,9 +15,11 @@ overlay_tmi.html?channel=twitch
 |enableDerivedUserColor|Assign a color to users who did not choose one|true|true,false
 |enableUserBadges|Display badges|true|true,false
 |badgeBaseSize|Image-Size to use for badges.|image_url_1x|image_url_1x, image_url_2x, image_url_4x
+|badgeSize|Size set resize the badge to. Set to 0 to disable resizing|0|
 |enableActionColors|Color action lines in the user color|true|true,false
 |emoteBaseSize|Which image size to choose before resizing.|1.0|1.0, 2.0, 3.0
 |emoteSize|Size set resize the emote to. Set to 0 to disable resizing|16|
+|emoteTheme|Emote the to use|light|light,dark
 |autodelete|Whether to delete old messages as soon as a message does not fit in the available vertical space anymore.|true|true,false
 |autoscroll|Whether the log should scroll automatically to the last message.  (Only if autodelete is disabled)|true|true,false
 |debugLogTags|Whether to log the tags - object to console|false|true,false
