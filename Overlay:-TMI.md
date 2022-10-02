@@ -12,6 +12,7 @@ overlay_tmi.html?channel=twitch
 | --- | --- | --- | --- |
 |channel|Required, name of the channel to display||
 |enableUserColors|Display usernames in the choosen color|true|true,false
+|enableDerivedUserColor|Assign a color to users who did not choose one|true|true,false
 |enableUserBadges|Display badges|true|true,false
 |badgeBaseSize|Image-Size to use for badges.|image_url_1x|image_url_1x, image_url_2x, image_url_4x
 |enableActionColors|Color action lines in the user color|true|true,false
