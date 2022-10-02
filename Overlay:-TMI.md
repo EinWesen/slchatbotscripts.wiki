@@ -27,7 +27,7 @@ You can use custom CSS in OBS to change the style. Here is a list of possible se
 
 | Selector | Description |
 | --- | --- |
-|body.chatlog|The complete log (add the class to the selector be more default than the default body style)|
+|body.chatlog|The complete log (add the class to the selector be more specific than the default body style)|
 |img.badge|Badges|
 |span.usr|Username|
 |span.usr.nc|Usernames, which had no color defined|
