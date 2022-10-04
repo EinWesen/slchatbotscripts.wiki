@@ -21,9 +21,16 @@ overlay_tmi.html?channel=twitch
 |emoteSize|Size set resize the emote to. Set to 0 to disable resizing|16|
 |emoteTheme|Emote the to use|light|light,dark
 |emoteJoinEnabled|Remove single spaces between emotes|false|true,false
-|autodelete|Whether to delete old messages as soon as a message does not fit in the available vertical space anymore.|true|true,false
-|autoscroll|Whether the log should scroll automatically to the last message.  (Only if autodelete is disabled)|true|true,false
+|messageOverflow|define handling of messages|hidden|hidden,auto,scroll [**_*explaination_**](#messageoverflow-detailed-options)|
+|maxMessages|How many messages to keep on cleanup for messageOverflow=auto|10|
 |debugLogTags|Whether to log the tags - object to console|false|true,false
+
+### messageOverflow (detailed options)
+| Option value | Description | 
+| --- | --- | 
+|hidden|Delete old messages until the new messages fits on screen|
+|auto|Automatically scroll to the bottom after adding a message, delete old message on a timer|
+|scroll|just add messages at the bottom|
 
 ## Customize style
 You can use custom CSS in OBS to change the style. Here is a list of possible selectors:
