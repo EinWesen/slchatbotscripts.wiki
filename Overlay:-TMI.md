@@ -11,9 +11,12 @@ overlay_tmi.html?channel=twitch
 | Name| Description | Default | Allowed Values
 | --- | --- | --- | --- |
 |channel|Required, name of the channel to display||
+|fontSize|set fontSize as CSS-Value|18px|
 |enableUserColors|Display usernames in the choosen color|true|true,false
 |enableDerivedUserColor|Assign a color to users who did not choose one|true|true,false
-|enableUserBadges|Display badges|true|true,false
+|enableUserBadges|Display badges|false|true,false
+|clientId|ClientId to use to access the HELIX API to get badge information|Required for badges|
+|accessToken|Acesstokento use to access the HELIX API to get badge informatio|Required for badges|
 |badgeBaseSize|Image-Size to use for badges.|image_url_1x|image_url_1x, image_url_2x, image_url_4x
 |badgeSize|Size set resize the badge to. Set to 0 to disable resizing|0|
 |enableActionColors|Color action lines in the user color|true|true,false
