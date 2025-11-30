@@ -12,9 +12,9 @@ $checkcooldown("1","!mycooldown","600","Wait for $cooldown") $username -> Comman
 * 2 = Global cooldown
 * 3 = User cooldown, but moderators are not affected
 * 4 = Global cooldown, but moderators are not affected
-### Cooldowname
-An internal name to track the cooldown is required. It is recommended to use the name of the command. But you could set two commands on teh same cooldown by using the same name.
-### Colldowntime
+### Cooldownname
+An internal name to track the cooldown is required. It is recommended to use the name of the command. But you could set two commands on the same cooldown by using the same name.
+### Cooldowntime
 :)
 ### Messsage
 This message gets posted if the command is on cooldown.
