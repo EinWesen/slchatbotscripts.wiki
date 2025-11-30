@@ -8,7 +8,7 @@ Saved Lines : $readalllines("c:\filename.txt", "|") !
 ```
 ## Arguments (in order)
 ### Filepath
-Ful path to file, similiar to the out of the box $readline
+Full path to file, similiar to the out of the box $readline
 
 ### Seperator
 Text to seperate each line by
